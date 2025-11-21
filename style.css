@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+body{
+    font-family: 'Outfit', sans-serif;/*Tipo de fuente*/
+    font-size: 15px;/*Tamaño de fuente*/
+    margin: 0;/*margen*/
+    padding: 0;/**/
+    background-color:  #202221 ;/*color de fondo*/
+}
+
+header{
+    background-color: #202221;/*fondo de color */
+    color: beige;/*Tcolor*/
+    text-align: center;/*alineacion del texto*/
+    font-size: 20px; /*Tamaño de fuente*/
+    padding: 1rem; /*Tamaño de margen*/
+}
+
+/*Navegacion*/
+nav{
+    font-family: 'Bebas Neue', sans-serif;/*Tipo de la letra para la barra de navegación*/
+    background-color:#4D574E ;/*Fondo de barra de navegación*/
+    padding: 0.5rem; /*Tamaño de margen*/
+    color: white;/*color*/
+    text-align: center;/*alineacion del texto*/
+    font-size: 20px; /*Tamaño de fuente*/
+}
+
+nav a{
+    color: #faf3e0;/*Color de enlaces*/
+    text-decoration: none;/*quita el subrtyado*/
+    margin: 0 30px;
+}
+
+nav a:hover{
+    text-decoration: underline;/*Subrayado*/
+}
+
+/*Imagen*/
+img{
+    display: block; /*Condicion de imagen a bloque en su comportamineto*/
+    margin-left: auto; /*Separacion Izquierda*/
+    margin-right: auto; /*Separacion Derecha*/
+}
+p{
+    font: 'Outfit', sans-serif;/*Tipo de fuente*/
+    font-size: 20px;/*Tamaño de fuente*/
+    text-align: center; /* Centra horizontalmente el texto dentro del footer */
+    color: white; /* Color del texto negro (ojo, esto hará que el texto no se vea porque fondo y texto son negro) */
+}
+/*Main*/
+main{
+    padding: 20px; /*Tamaño de margen*/
+}
+
+section{
+    margin-bottom: 20px;
+}
+
+/*Lista*/
+
+h2{
+    color: #956e2f; /*Color de la fuente*/
+    font-family: 'Bebas Neue', sans-serif;/*Tipo de la letra */
+    text-align: center;/*alineacion del texto*/
+    font-size: 30px; /*Tamaño de fuente*/
+
+}
+
+ul{
+    list-style: square; /*Tipo de icono del listado*/
+    color: beige;/*Tcolor*/
+    font: 'Outfit', sans-serif;/*Tipo de fuente*/
+    font-size: 20px;/*Tamaño de fuente*/
+}
+
+/*tablas*/
+
+table{
+    width: 98%; /*Define el ancho*/
+    border-collapse: collapse; /* es para el borde de las tablas */
+    margin :15px; /*Define el espacio externo alrededor del elemento.*/
+}
+table, th, td{
+    border: 1px solid white; /*Define el contorno de la tabla */
+}
+th, td{
+    padding: 10px; /*Separacion */
+    text-align: center; /*Alinieacion*/
+    color: aliceblue; /*Color de fiuente*/
+}
+
+/*Formulario*/
+
+form{
+    background: gray ; /*Color de fondo*/
+    padding: 15px; /*Separacion */
+    border-radius: 8px; /*Redondeo  */
+    box-shadow: 0 0 5px rgba(0 0 0 1) ;
+}
+label{
+    display: block;
+    margin-top: 10px;
+}
+input,textarea, select,button{
+    width: 99.5%; /* Ancho total del elemento igual al 100% de su contenedor */
+    padding: 8px; /* En tablas, une los bordes de celdas para que no se vean dobles */
+    margin-top: 5px; /* Espacio externo uniforme de 15 píxeles alrededor del elemento */
+    border: 1px solid black; /* Borde de 1 píxel, sólido y negro */
+    border-radius: 5px; /* Bordes redondeados con radio de 5 píxeles */
+}
+footer{
+    background: black; /* Color de fondo negro */
+    color: white; /* Color del texto negro (ojo, esto hará que el texto no se vea porque fondo y texto son negro) */
+    text-align: center; /* Centra horizontalmente el texto dentro del footer */
+    padding: 1rem; /* Espacio interno (relleno) de 1 rem (unidad relativa, suele ser 16px) */
+    margin-top: 20px;  /* Margen superior de 20 píxeles para separar el footer del contenido anterior */
+}
